@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime cache and local indexes
+*.log
+*.db
+*.sqlite3
+course_rag.sqlite
+course_rag.sqlite-*
+
+# Local environment
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Generated paper and render artifacts
+*.docx
+~$*
+paper_render/
+build_rag_paper.py
+
+# Temporary experiment data
+course_rag_demo_docs/
+*.tmp
+*.bak
